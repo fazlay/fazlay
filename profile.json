@@ -1,0 +1,48 @@
+{
+  "_about": "Hand-kept facts. Numbers (repos, stars, languages) are fetched by scripts/fetch.py and never typed here. Edit freely - build.py reads this file on every run.",
+  "name": "Fazlay Rabbi",
+  "kicker": "ODOO \u00d7 PYTHON DEVELOPER",
+  "tagline": "Odoo, Python and the web apps around them \u2014 ERP, HRMS and billing that ship.",
+  "about": "I'm Fazlay, an Odoo developer. Since 2016 I've shipped ERP systems end to end: Python modules, PostgreSQL schemas, REST APIs, and the React front-ends on top. Mostly Odoo 18 and 19 now.",
+  "links": {
+    "linkedin": {"label": "LinkedIn", "url": "https://www.linkedin.com/in/fazlay0rabbi/", "tone": "primary"},
+    "github": {"label": "GitHub", "url": "https://github.com/fazlay", "tone": "accent"},
+    "email": {"label": "rfazlay21@gmail.com", "url": "mailto:rfazlay21@gmail.com", "tone": "warm"}
+  },
+  "apps": [
+    {
+      "id": "hms-odoo",
+      "name": "hms-odoo",
+      "repo": "hms-odoo",
+      "line": "Hospital management as an Odoo module: patients, appointments, billing, one deployable addon.",
+      "chips": ["Odoo"],
+      "tone": "primary"
+    },
+    {
+      "id": "odoo-hrms-19-core",
+      "name": "odoo-hrms-19-core",
+      "repo": "odoo-hrms-19-core",
+      "line": "HRMS core for Odoo 19 - employees, attendance and payroll-ready structures.",
+      "chips": ["Odoo 19"],
+      "tone": "accent"
+    },
+    {
+      "id": "custom-addons",
+      "name": "custom-addons",
+      "repo": "custom-addons",
+      "line": "Customer-specific Odoo addons, built for real installs and kept deployable.",
+      "chips": ["Odoo"],
+      "tone": "warm"
+    },
+    {
+      "id": "vacuology",
+      "name": "Vacuology-O",
+      "repo": "Vacuology-O",
+      "line": "A robotic vacuum storefront: React front-end with its own Node.js backend.",
+      "chips": ["React"],
+      "tone": "primary"
+    }
+  ],
+  "toolbox": ["Odoo 19", "Odoo 18", "Python", "PostgreSQL", "JavaScript", "React", "TypeScript",
+              "Node.js", "REST APIs", "Docker", "Linux", "Git", "WordPress"]
+}

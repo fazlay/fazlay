@@ -1,0 +1,692 @@
+{
+ "forks": 27,
+ "langs_repos": 12,
+ "langs_window": "pushed in the last 2 years",
+ "languages": [
+  [
+   "Python",
+   6
+  ],
+  [
+   "TypeScript",
+   3
+  ],
+  [
+   "JavaScript",
+   2
+  ],
+  [
+   "HTML",
+   1
+  ]
+ ],
+ "repos": [
+  {
+   "description": "",
+   "language": "Python",
+   "name": "custom-addons",
+   "pushed_at": "2026-10-10",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/custom-addons"
+  },
+  {
+   "description": "",
+   "language": "",
+   "name": "skills",
+   "pushed_at": "2026-09-27",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/skills"
+  },
+  {
+   "description": "",
+   "language": "Python",
+   "name": "upstra-custom-addons",
+   "pushed_at": "2026-09-21",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/upstra-custom-addons"
+  },
+  {
+   "description": "this is core ",
+   "language": "Python",
+   "name": "odoo-hrms-19-core",
+   "pushed_at": "2026-07-29",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/odoo-hrms-19-core"
+  },
+  {
+   "description": "",
+   "language": "Python",
+   "name": "applicant-skill-filter-auto",
+   "pushed_at": "2026-07-11",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/applicant-skill-filter-auto"
+  },
+  {
+   "description": "",
+   "language": "",
+   "name": "HRMS-mobile-app-api",
+   "pushed_at": "2026-04-06",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/HRMS-mobile-app-api"
+  },
+  {
+   "description": "HMS for Hospital",
+   "language": "JavaScript",
+   "name": "meta-health",
+   "pushed_at": "2026-04-02",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/meta-health"
+  },
+  {
+   "description": "",
+   "language": "TypeScript",
+   "name": "odoo-hrms-harmonic",
+   "pushed_at": "2026-01-22",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/odoo-hrms-harmonic"
+  },
+  {
+   "description": "",
+   "language": "Python",
+   "name": "contact_selection",
+   "pushed_at": "2025-04-24",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/contact_selection"
+  },
+  {
+   "description": "Hospital managment system odoo custom Module",
+   "language": "Python",
+   "name": "hms-odoo",
+   "pushed_at": "2025-03-05",
+   "stars": 1,
+   "topics": [],
+   "url": "https://github.com/fazlay/hms-odoo"
+  },
+  {
+   "description": "A VAcume Selleing Website ",
+   "language": "JavaScript",
+   "name": "Vacuology-O",
+   "pushed_at": "2025-01-09",
+   "stars": 1,
+   "topics": [],
+   "url": "https://github.com/fazlay/Vacuology-O"
+  },
+  {
+   "description": "",
+   "language": "TypeScript",
+   "name": "sharetrip--project-",
+   "pushed_at": "2024-12-29",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/sharetrip--project-"
+  },
+  {
+   "description": "",
+   "language": "TypeScript",
+   "name": "frontend",
+   "pushed_at": "2024-12-25",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/frontend"
+  },
+  {
+   "description": "Product Card with Chekout page",
+   "language": "HTML",
+   "name": "product-card",
+   "pushed_at": "2024-12-19",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/product-card"
+  },
+  {
+   "description": "",
+   "language": "TypeScript",
+   "name": "cis-scraping",
+   "pushed_at": "2024-10-31",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/cis-scraping"
+  },
+  {
+   "description": "",
+   "language": "Python",
+   "name": "ciswebserver",
+   "pushed_at": "2024-10-27",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/ciswebserver"
+  },
+  {
+   "description": "ciswebscraping",
+   "language": "Python",
+   "name": "ciswebscraping",
+   "pushed_at": "2024-10-27",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/ciswebscraping"
+  },
+  {
+   "description": "glassmorph-dashboard",
+   "language": "TypeScript",
+   "name": "glassmorph-dashboard",
+   "pushed_at": "2024-10-16",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/glassmorph-dashboard"
+  },
+  {
+   "description": "solo theme- a wp theme based on elementor and woocommerce",
+   "language": "CSS",
+   "name": "harry_demo",
+   "pushed_at": "2024-07-06",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/harry_demo"
+  },
+  {
+   "description": "IT Service Marketing Agency",
+   "language": "HTML",
+   "name": "portfolio-html",
+   "pushed_at": "2024-03-05",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/portfolio-html"
+  },
+  {
+   "description": "",
+   "language": "TypeScript",
+   "name": "crypto-landing",
+   "pushed_at": "2024-02-22",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/crypto-landing"
+  },
+  {
+   "description": "designer-portfolio",
+   "language": "TypeScript",
+   "name": "designer-portfolio",
+   "pushed_at": "2023-11-18",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/designer-portfolio"
+  },
+  {
+   "description": "conference-scheduler",
+   "language": "TypeScript",
+   "name": "conference-scheduler",
+   "pushed_at": "2023-09-19",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/conference-scheduler"
+  },
+  {
+   "description": "",
+   "language": "PHP",
+   "name": "wp-custom-login-plugin",
+   "pushed_at": "2023-09-01",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/wp-custom-login-plugin"
+  },
+  {
+   "description": "Wordpress practice theme",
+   "language": "PHP",
+   "name": "preocoder-theme",
+   "pushed_at": "2023-08-31",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/preocoder-theme"
+  },
+  {
+   "description": "recruitment-landing-page",
+   "language": "JavaScript",
+   "name": "recruitment-landing-page",
+   "pushed_at": "2023-08-02",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/recruitment-landing-page"
+  },
+  {
+   "description": "",
+   "language": "TypeScript",
+   "name": "Workspace-dashboard",
+   "pushed_at": "2023-07-14",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/Workspace-dashboard"
+  },
+  {
+   "description": "",
+   "language": "",
+   "name": "fazlay",
+   "pushed_at": "2023-06-26",
+   "stars": 1,
+   "topics": [],
+   "url": "https://github.com/fazlay/fazlay"
+  },
+  {
+   "description": "",
+   "language": "TypeScript",
+   "name": "transporter-app",
+   "pushed_at": "2023-06-11",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/transporter-app"
+  },
+  {
+   "description": "",
+   "language": "JavaScript",
+   "name": "test-payment",
+   "pushed_at": "2023-05-31",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/test-payment"
+  },
+  {
+   "description": "Website related to robotic vacuum",
+   "language": "JavaScript",
+   "name": "Vacuology-O-server",
+   "pushed_at": "2023-05-16",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/Vacuology-O-server"
+  },
+  {
+   "description": "A Cross platform mobile app . Build with React Native CLI ",
+   "language": "TypeScript",
+   "name": "traveler",
+   "pushed_at": "2023-05-02",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/traveler"
+  },
+  {
+   "description": "",
+   "language": "JavaScript",
+   "name": "reactecom",
+   "pushed_at": "2023-01-05",
+   "stars": 1,
+   "topics": [],
+   "url": "https://github.com/fazlay/reactecom"
+  },
+  {
+   "description": "This is a Blog App",
+   "language": "CSS",
+   "name": "super-blog-app",
+   "pushed_at": "2022-12-21",
+   "stars": 1,
+   "topics": [],
+   "url": "https://github.com/fazlay/super-blog-app"
+  },
+  {
+   "description": "This project is build as a course project of Modern JavaScript . This is a Recipe app build on Pure ES6 javaScript",
+   "language": "HTML",
+   "name": "Recipe-app",
+   "pushed_at": "2022-12-13",
+   "stars": 1,
+   "topics": [],
+   "url": "https://github.com/fazlay/Recipe-app"
+  },
+  {
+   "description": "mega_app",
+   "language": "JavaScript",
+   "name": "mega_app",
+   "pushed_at": "2022-10-08",
+   "stars": 1,
+   "topics": [],
+   "url": "https://github.com/fazlay/mega_app"
+  },
+  {
+   "description": "",
+   "language": "",
+   "name": "redux-bookShelf",
+   "pushed_at": "2022-09-02",
+   "stars": 1,
+   "topics": [],
+   "url": "https://github.com/fazlay/redux-bookShelf"
+  },
+  {
+   "description": "",
+   "language": "TypeScript",
+   "name": "dsfsds",
+   "pushed_at": "2022-03-22",
+   "stars": 1,
+   "topics": [],
+   "url": "https://github.com/fazlay/dsfsds"
+  },
+  {
+   "description": "",
+   "language": "JavaScript",
+   "name": "todo-backend",
+   "pushed_at": "2022-03-09",
+   "stars": 1,
+   "topics": [],
+   "url": "https://github.com/fazlay/todo-backend"
+  },
+  {
+   "description": "TODO app with Node Js backend",
+   "language": "TypeScript",
+   "name": "todo-prayers-",
+   "pushed_at": "2022-03-09",
+   "stars": 1,
+   "topics": [],
+   "url": "https://github.com/fazlay/todo-prayers-"
+  },
+  {
+   "description": "",
+   "language": "JavaScript",
+   "name": "Socket-io-backend",
+   "pushed_at": "2022-02-28",
+   "stars": 1,
+   "topics": [],
+   "url": "https://github.com/fazlay/Socket-io-backend"
+  },
+  {
+   "description": "",
+   "language": "JavaScript",
+   "name": "plant-RN",
+   "pushed_at": "2022-02-26",
+   "stars": 1,
+   "topics": [],
+   "url": "https://github.com/fazlay/plant-RN"
+  },
+  {
+   "description": "",
+   "language": "JavaScript",
+   "name": "realtime-Dashbord",
+   "pushed_at": "2022-02-23",
+   "stars": 1,
+   "topics": [],
+   "url": "https://github.com/fazlay/realtime-Dashbord"
+  },
+  {
+   "description": "",
+   "language": "JavaScript",
+   "name": "todo_Shopping_list-RN",
+   "pushed_at": "2022-02-21",
+   "stars": 1,
+   "topics": [],
+   "url": "https://github.com/fazlay/todo_Shopping_list-RN"
+  },
+  {
+   "description": "",
+   "language": "JavaScript",
+   "name": "redPro-survey",
+   "pushed_at": "2022-02-17",
+   "stars": 1,
+   "topics": [],
+   "url": "https://github.com/fazlay/redPro-survey"
+  },
+  {
+   "description": "",
+   "language": "JavaScript",
+   "name": "movie-Review-RN",
+   "pushed_at": "2022-02-14",
+   "stars": 1,
+   "topics": [],
+   "url": "https://github.com/fazlay/movie-Review-RN"
+  },
+  {
+   "description": "",
+   "language": "JavaScript",
+   "name": "quiz-app-printfulAPI",
+   "pushed_at": "2022-01-27",
+   "stars": 1,
+   "topics": [],
+   "url": "https://github.com/fazlay/quiz-app-printfulAPI"
+  },
+  {
+   "description": "RN course Project ",
+   "language": "JavaScript",
+   "name": "MealsToGo",
+   "pushed_at": "2022-01-25",
+   "stars": 1,
+   "topics": [],
+   "url": "https://github.com/fazlay/MealsToGo"
+  },
+  {
+   "description": "stock app from free api",
+   "language": "JavaScript",
+   "name": "stock-app",
+   "pushed_at": "2022-01-21",
+   "stars": 1,
+   "topics": [],
+   "url": "https://github.com/fazlay/stock-app"
+  },
+  {
+   "description": "This is assign task ",
+   "language": "JavaScript",
+   "name": "movie-text",
+   "pushed_at": "2022-01-15",
+   "stars": 1,
+   "topics": [],
+   "url": "https://github.com/fazlay/movie-text"
+  },
+  {
+   "description": "This is my personal Porfolio",
+   "language": "CSS",
+   "name": "personalPortFolio",
+   "pushed_at": "2022-01-01",
+   "stars": 1,
+   "topics": [],
+   "url": "https://github.com/fazlay/personalPortFolio"
+  },
+  {
+   "description": "",
+   "language": "JavaScript",
+   "name": "article-swiper",
+   "pushed_at": "2021-12-30",
+   "stars": 1,
+   "topics": [],
+   "url": "https://github.com/fazlay/article-swiper"
+  },
+  {
+   "description": "",
+   "language": "JavaScript",
+   "name": "sapien-dashbord",
+   "pushed_at": "2021-12-27",
+   "stars": 1,
+   "topics": [],
+   "url": "https://github.com/fazlay/sapien-dashbord"
+  },
+  {
+   "description": "",
+   "language": "JavaScript",
+   "name": "Edabro-app",
+   "pushed_at": "2021-12-20",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/Edabro-app"
+  },
+  {
+   "description": "",
+   "language": "JavaScript",
+   "name": "placeholder-blog",
+   "pushed_at": "2021-12-06",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/placeholder-blog"
+  },
+  {
+   "description": "Task for internship - API randomuser.com",
+   "language": "JavaScript",
+   "name": "randomuser",
+   "pushed_at": "2021-12-05",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/randomuser"
+  },
+  {
+   "description": "",
+   "language": "JavaScript",
+   "name": "travel-king-serverSide",
+   "pushed_at": "2021-11-26",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/travel-king-serverSide"
+  },
+  {
+   "description": "A trekking related website WIth MERN Stack",
+   "language": "JavaScript",
+   "name": "Travel-King",
+   "pushed_at": "2021-11-25",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/Travel-King"
+  },
+  {
+   "description": "A website related to Hair Loss ",
+   "language": "JavaScript",
+   "name": "hairLossClinic",
+   "pushed_at": "2021-11-25",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/hairLossClinic"
+  },
+  {
+   "description": "This is simple form validation without using any third party package . Only used react-hook ",
+   "language": "JavaScript",
+   "name": "form-validation",
+   "pushed_at": "2021-11-21",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/form-validation"
+  },
+  {
+   "description": "",
+   "language": "JavaScript",
+   "name": "ema-jhon-server",
+   "pushed_at": "2021-10-27",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/ema-jhon-server"
+  },
+  {
+   "description": "",
+   "language": "JavaScript",
+   "name": "Show-time",
+   "pushed_at": "2021-10-05",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/Show-time"
+  },
+  {
+   "description": "",
+   "language": "JavaScript",
+   "name": "react-meal",
+   "pushed_at": "2021-09-24",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/react-meal"
+  },
+  {
+   "description": "",
+   "language": "JavaScript",
+   "name": "react-ecommerce",
+   "pushed_at": "2021-09-24",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/react-ecommerce"
+  },
+  {
+   "description": "",
+   "language": "JavaScript",
+   "name": "Independent-Countries-",
+   "pushed_at": "2021-09-20",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/Independent-Countries-"
+  },
+  {
+   "description": "",
+   "language": "HTML",
+   "name": "gym-logger",
+   "pushed_at": "2021-09-14",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/gym-logger"
+  },
+  {
+   "description": "",
+   "language": "HTML",
+   "name": "fooddb-api-",
+   "pushed_at": "2021-08-28",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/fooddb-api-"
+  },
+  {
+   "description": "https://fazlay.github.io/copa-ass02/",
+   "language": "HTML",
+   "name": "copa-ass02",
+   "pushed_at": "2021-07-14",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/copa-ass02"
+  },
+  {
+   "description": "",
+   "language": "",
+   "name": "copa-america-ass02",
+   "pushed_at": "2021-07-14",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/copa-america-ass02"
+  },
+  {
+   "description": "https://fazlay.github.io/assignment-001/index.html",
+   "language": "HTML",
+   "name": "assignment-001",
+   "pushed_at": "2021-07-06",
+   "stars": 1,
+   "topics": [],
+   "url": "https://github.com/fazlay/assignment-001"
+  },
+  {
+   "description": "https://fazlay.github.io/PHdevloper-portfolio/",
+   "language": "HTML",
+   "name": "PHdevloper-portfolio",
+   "pushed_at": "2021-07-04",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/PHdevloper-portfolio"
+  },
+  {
+   "description": "",
+   "language": "JavaScript",
+   "name": "frontPage",
+   "pushed_at": "2021-06-02",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/frontPage"
+  },
+  {
+   "description": "",
+   "language": "JavaScript",
+   "name": "RocketWatcher",
+   "pushed_at": "2021-05-05",
+   "stars": 0,
+   "topics": [],
+   "url": "https://github.com/fazlay/RocketWatcher"
+  }
+ ],
+ "today": "2026-12-10",
+ "total_stars": 33,
+ "user": {
+  "avatar": "https://avatars.githubusercontent.com/u/17736466?v=4",
+  "created_at": "2016-03-09T04:22:10Z",
+  "followers": 0,
+  "login": "fazlay",
+  "name": "Fazlay Rabbi",
+  "public_repos": 110
+ }
+}
