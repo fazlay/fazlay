@@ -8,7 +8,7 @@
 
 <picture><source media="(prefers-color-scheme: dark) and (max-width: 620px)" srcset="assets/board-phone-dark.svg"><source media="(max-width: 620px)" srcset="assets/board-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/board-dark.svg"><img src="assets/board-light.svg" width="100%" alt="On GitHub: 110 public repos, 33 stars earned, main language Python, coding since 2016."></picture>
 
-<picture><source media="(prefers-color-scheme: dark) and (max-width: 620px)" srcset="assets/langs-phone-dark.svg"><source media="(max-width: 620px)" srcset="assets/langs-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/langs-dark.svg"><img src="assets/langs-light.svg" width="100%" alt="Repos pushed in the last two years, by main language: Python 6, TypeScript 3, JavaScript 2."></picture>
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 620px)" srcset="assets/langs-phone-dark.svg"><source media="(max-width: 620px)" srcset="assets/langs-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/langs-dark.svg"><img src="assets/langs-light.svg" width="100%" alt="Repos pushed in the last two years, by main language: Python 7, TypeScript 3, JavaScript 2."></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/label-ship-dark.svg"><img src="assets/label-ship-light.svg" width="100%" alt="What I build"></picture>
 

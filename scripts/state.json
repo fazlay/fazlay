@@ -1,11 +1,11 @@
 {
  "forks": 27,
- "langs_repos": 12,
+ "langs_repos": 13,
  "langs_window": "pushed in the last 2 years",
  "languages": [
   [
    "Python",
-   6
+   7
   ],
   [
    "TypeScript",
@@ -21,6 +21,15 @@
   ]
  ],
  "repos": [
+  {
+   "description": "",
+   "language": "Python",
+   "name": "fazlay",
+   "pushed_at": "2026-12-10",
+   "stars": 1,
+   "topics": [],
+   "url": "https://github.com/fazlay/fazlay"
+  },
   {
    "description": "",
    "language": "Python",
@@ -263,15 +272,6 @@
    "stars": 0,
    "topics": [],
    "url": "https://github.com/fazlay/Workspace-dashboard"
-  },
-  {
-   "description": "",
-   "language": "",
-   "name": "fazlay",
-   "pushed_at": "2023-06-26",
-   "stars": 1,
-   "topics": [],
-   "url": "https://github.com/fazlay/fazlay"
   },
   {
    "description": "",
